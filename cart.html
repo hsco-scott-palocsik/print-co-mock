@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart — Hawthorne Print Co</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="announcement">Free US shipping on orders over $75</div>
+
+  <header id="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Hawthorne Print Co</a>
+      <div class="search">
+        <span class="search-icon">&#128269;</span>
+        <input type="text" placeholder="Search...">
+      </div>
+      <div class="header-actions">
+
+        <div class="account-dropdown-wrap">
+          <button class="icon-btn" id="account-toggle" title="My Account" aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </button>
+          <div class="account-dropdown" id="account-dropdown" hidden>
+            <div class="account-dropdown-email">hsco.scott.palocsik@gmail.com</div>
+            <div class="account-dropdown-divider"></div>
+            <a href="account.html" class="account-dropdown-item">My Profile</a>
+            <a href="orders.html" class="account-dropdown-item">Orders</a>
+            <div class="account-dropdown-divider"></div>
+            <a href="#" class="account-dropdown-item signout-item">Sign out</a>
+          </div>
+        </div>
+
+        <button class="icon-btn" title="Wishlist">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn cart-btn icon-btn--active" title="Cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96C5 16.1 6.9 18 9 18h12v-2H9.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63H19c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 23.5 5H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+          </svg>
+          <span class="cart-badge" id="cart-badge">2</span>
+        </button>
+
+      </div>
+    </div>
+  </header>
+
+  <main class="cart-main">
+
+    <div class="cart-layout">
+
+      <!-- Items -->
+      <div class="cart-items">
+        <h1 class="cart-title">Your Cart</h1>
+
+        <div class="shipping-nudge" id="shipping-nudge">
+          <div class="shipping-nudge-bar">
+            <div class="shipping-nudge-fill" id="nudge-fill"></div>
+          </div>
+          <p id="nudge-text"></p>
+        </div>
+
+        <div class="cart-item" data-id="1" data-price="18.50">
+          <div class="cart-item-swatch" style="background: #d4a843;"></div>
+          <div class="cart-item-info">
+            <div class="cart-item-name">Thatched in Honey</div>
+            <div class="cart-item-meta">by Moda Fabrics &middot; 44" wide</div>
+            <div class="cart-item-variant">1 yard</div>
+            <button class="cart-item-remove" data-remove="1">Remove</button>
+          </div>
+          <div class="cart-item-right">
+            <div class="cart-item-price" data-line-price>$18.50</div>
+            <div class="qty-control">
+              <button class="qty-btn" data-action="decrease" data-id="1">&#8722;</button>
+              <span class="qty-value" data-qty>1</span>
+              <button class="qty-btn" data-action="increase" data-id="1">&#43;</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cart-item" data-id="2" data-price="22.00">
+          <div class="cart-item-swatch" style="background: #b8cfd4;"></div>
+          <div class="cart-item-info">
+            <div class="cart-item-name">Speckled in Cloud</div>
+            <div class="cart-item-meta">by Ruby Star Society &middot; 44" wide</div>
+            <div class="cart-item-variant">1 yard</div>
+            <button class="cart-item-remove" data-remove="2">Remove</button>
+          </div>
+          <div class="cart-item-right">
+            <div class="cart-item-price" data-line-price>$22.00</div>
+            <div class="qty-control">
+              <button class="qty-btn" data-action="decrease" data-id="2">&#8722;</button>
+              <span class="qty-value" data-qty>1</span>
+              <button class="qty-btn" data-action="increase" data-id="2">&#43;</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cart-empty" id="cart-empty" hidden>
+          <p class="empty-state-title">Your cart is empty</p>
+          <p class="empty-state-sub">Looks like you haven't added anything yet.</p>
+          <a href="index.html" class="btn-hero" style="display:inline-block;margin-top:16px;font-size:0.88rem;padding:10px 24px;">Start shopping</a>
+        </div>
+
+      </div>
+
+      <!-- Summary -->
+      <div class="cart-summary" id="cart-summary">
+        <h2 class="cart-summary-title">Order Summary</h2>
+
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="summary-subtotal">$40.50</span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping</span>
+          <span id="summary-shipping">Calculated at checkout</span>
+        </div>
+        <div class="summary-divider"></div>
+        <div class="summary-row summary-row--total">
+          <span>Total</span>
+          <span id="summary-total">$40.50</span>
+        </div>
+
+        <button class="btn-checkout">Proceed to checkout</button>
+        <a href="index.html" class="continue-shopping" style="display:block;text-align:center;margin-top:12px;">&#8592; Continue shopping</a>
+      </div>
+
+    </div>
+
+  </main>
+
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

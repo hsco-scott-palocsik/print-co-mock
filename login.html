@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — Hawthorne Print Co</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="auth-body">
+
+  <div class="announcement">Free US shipping on orders over $75</div>
+
+  <header id="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Hawthorne Print Co</a>
+      <div class="search">
+        <span class="search-icon">&#128269;</span>
+        <input type="text" placeholder="Search...">
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" title="Wishlist">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+        </button>
+        <a href="cart.html" class="icon-btn cart-btn" title="Cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-badge">2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <div class="auth-card">
+
+      <!-- Step 1: Email -->
+      <div id="step-email">
+        <h1 class="auth-title">Continue with email</h1>
+        <p class="auth-sub">Enter your email address. If you already have an account, we'll sign you in. If not, we'll create one for you.</p>
+
+        <div class="form-group" style="margin-top: 24px;">
+          <input type="email" class="field-input auth-input" id="email-input" placeholder="Email" autocomplete="email">
+        </div>
+
+        <button class="btn-auth" id="send-pin-btn">Send PIN</button>
+
+        <p class="auth-legal">By continuing you agree to our <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</p>
+      </div>
+
+      <!-- Step 2: PIN -->
+      <div id="step-pin" hidden>
+        <h1 class="auth-title">Check your email</h1>
+        <p class="auth-sub">We sent a 6-digit PIN to <strong id="pin-email-display"></strong>. Enter it below to sign in.</p>
+
+        <div class="pin-inputs" id="pin-inputs">
+          <input class="pin-digit" type="text" inputmode="numeric" maxlength="1">
+          <input class="pin-digit" type="text" inputmode="numeric" maxlength="1">
+          <input class="pin-digit" type="text" inputmode="numeric" maxlength="1">
+          <input class="pin-digit" type="text" inputmode="numeric" maxlength="1">
+          <input class="pin-digit" type="text" inputmode="numeric" maxlength="1">
+          <input class="pin-digit" type="text" inputmode="numeric" maxlength="1">
+        </div>
+
+        <button class="btn-auth" id="verify-pin-btn">Verify PIN</button>
+
+        <p class="auth-resend">Didn't get it? <button class="btn-link" id="resend-btn">Resend PIN</button></p>
+        <p class="auth-resend"><button class="btn-link" id="change-email-btn">Use a different email</button></p>
+      </div>
+
+      <!-- Step 3: Success -->
+      <div id="step-success" hidden>
+        <div class="auth-success-icon">&#10003;</div>
+        <h1 class="auth-title">You're signed in</h1>
+        <p class="auth-sub">Welcome back. Taking you to your account...</p>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="js/login.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

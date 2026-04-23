@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account — Hawthorne Print Co</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="announcement">Free US shipping on orders over $75</div>
+
+  <header id="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Hawthorne Print Co</a>
+      <div class="search">
+        <span class="search-icon">&#128269;</span>
+        <input type="text" placeholder="Search...">
+      </div>
+      <div class="header-actions">
+
+        <div class="account-dropdown-wrap">
+          <button class="icon-btn icon-btn--active" id="account-toggle" title="My Account" aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+            </svg>
+          </button>
+          <div class="account-dropdown" id="account-dropdown" hidden>
+            <div class="account-dropdown-email">hsco.scott.palocsik@gmail.com</div>
+            <div class="account-dropdown-divider"></div>
+            <a href="account.html" class="account-dropdown-item">My Profile</a>
+            <a href="orders.html" class="account-dropdown-item">Orders</a>
+            <div class="account-dropdown-divider"></div>
+            <a href="login.html" class="account-dropdown-item signout-item">Sign out</a>
+          </div>
+        </div>
+
+        <button class="icon-btn" title="Wishlist">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+        </button>
+
+        <a href="cart.html" class="icon-btn cart-btn" title="Cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-badge">2</span>
+        </a>
+
+      </div>
+    </div>
+  </header>
+
+  <nav class="tab-nav">
+    <div class="tab-nav-inner">
+      <a href="account.html" class="active">Profile</a>
+      <a href="orders.html">Orders</a>
+      <a href="addresses.html">Addresses</a>
+      <a href="payment.html">Payment</a>
+    </div>
+  </nav>
+
+  <main>
+    <div class="profile-header">
+      <div class="avatar">H</div>
+      <div>
+        <h1>My Profile</h1>
+        <p class="profile-email">hsco.scott.palocsik@gmail.com</p>
+        <p class="profile-subtitle">Manage your personal details and sign-in preferences.</p>
+      </div>
+    </div>
+
+    <div class="progress-bar-wrap">
+      <div class="progress-bar-label">
+        Profile 75% complete &mdash; <span>add your full name to finish</span>
+      </div>
+      <div class="progress-bar-track">
+        <div class="progress-bar-fill" style="width: 75%"></div>
+      </div>
+    </div>
+
+    <div class="fields-section">
+
+      <div class="field-card" data-field="full-name">
+        <div class="field-meta">
+          <div class="field-label">Full name <span class="badge-missing">MISSING</span></div>
+          <div class="field-value empty" data-display>Not set</div>
+          <div class="field-edit-area" data-edit hidden>
+            <input type="text" class="field-input" placeholder="Enter your full name">
+            <div class="field-actions">
+              <button class="btn-save">Save</button>
+              <button class="btn-cancel">Cancel</button>
+            </div>
+          </div>
+        </div>
+        <button class="btn-add" data-trigger>+ Add</button>
+      </div>
+
+      <div class="field-card" data-field="email">
+        <div class="field-meta">
+          <div class="field-label">Email address</div>
+          <div class="field-value" data-display>hsco.scott.palocsik@gmail.com</div>
+          <div class="field-edit-area" data-edit hidden>
+            <input type="email" class="field-input" value="hsco.scott.palocsik@gmail.com">
+            <div class="field-actions">
+              <button class="btn-save">Save</button>
+              <button class="btn-cancel">Cancel</button>
+            </div>
+          </div>
+        </div>
+        <button class="btn-edit" data-trigger>Edit</button>
+      </div>
+
+      <div class="field-card" data-field="phone">
+        <div class="field-meta">
+          <div class="field-label">Phone number</div>
+          <div class="field-value" data-display>1 (631) 513-7716</div>
+          <div class="field-edit-area" data-edit hidden>
+            <input type="tel" class="field-input" value="1 (631) 513-7716">
+            <div class="field-actions">
+              <button class="btn-save">Save</button>
+              <button class="btn-cancel">Cancel</button>
+            </div>
+          </div>
+        </div>
+        <button class="btn-edit" data-trigger>Edit</button>
+      </div>
+
+      <div class="field-card" data-field="pin">
+        <div class="field-meta">
+          <div class="field-label">Sign-in PIN delivery</div>
+          <div class="field-value" data-display>Text Message</div>
+          <div class="field-edit-area" data-edit hidden>
+            <input type="text" class="field-input" value="Text Message">
+            <div class="field-actions">
+              <button class="btn-save">Save</button>
+              <button class="btn-cancel">Cancel</button>
+            </div>
+          </div>
+        </div>
+        <button class="btn-edit" data-trigger>Edit</button>
+      </div>
+
+    </div>
+
+    <div class="page-footer">
+      <a href="index.html" class="continue-shopping">&#8592; Continue shopping</a>
+      <a class="delete-link" id="delete-link" href="#">Close my account</a>
+    </div>
+
+    <div class="modal-overlay" id="delete-modal" hidden>
+      <div class="modal">
+        <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+        <h2>Close your account?</h2>
+        <p>This will permanently delete your account and all your data. This cannot be undone.</p>
+        <div class="modal-actions">
+          <button class="btn-modal-cancel" id="modal-cancel">Keep my account</button>
+          <button class="btn-modal-confirm" id="modal-confirm">Yes, close account</button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
